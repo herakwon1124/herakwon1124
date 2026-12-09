@@ -1,6 +1,6 @@
 # Hyeyun Kwon
 
-Undergraduate student at **Hanyang University**, double majoring in Information Systems and Finance & Management (expected graduation: August 2027). Currently an exchange student at **New York University** (Fall 2026).
+Undergraduate student at **Hanyang University**, double majoring in Information Systems and Finance (expected graduation: August 2027). Currently an exchange student at **New York University** (Fall 2026).
 
 ## Research Interests
 
