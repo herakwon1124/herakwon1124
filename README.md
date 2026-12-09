@@ -27,4 +27,4 @@ Undergraduate student at **Hanyang University**, double majoring in Information 
 
 ## Contact
 
-- Email: herakwon1124@hanyang.ac.kr
+- Email: hk4926@nyu.edu
